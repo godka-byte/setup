@@ -8,6 +8,10 @@ vim.pack.add({
 		branch = "main",
 		build = ":TSUpdate",
 	},
+	{
+		src = "https://github.com/rose-pine/neovim",
+		name = "rose-pine",
+	},
 	-- Language Server Protocols
 	"https://www.github.com/neovim/nvim-lspconfig",
 	"https://github.com/mason-org/mason.nvim",
@@ -27,6 +31,7 @@ packadd("gitsigns.nvim")
 packadd("mini.nvim")
 packadd("fzf-lua")
 packadd("nvim-tree.lua")
+packadd("rose-pine")
 -- LSP
 packadd("nvim-lspconfig")
 packadd("mason.nvim")

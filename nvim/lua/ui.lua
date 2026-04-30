@@ -1,5 +1,7 @@
 vim.opt.termguicolors = true
-vim.cmd.colorscheme("habamax")
+
+require("rose-pine").setup()
+vim.cmd.colorscheme("rose-pine-dawn")
 
 local function set_transparent() -- set UI component to transparent
 	local groups = {
