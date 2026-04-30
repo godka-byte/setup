@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "claude-code": "^1.0.0",
+    "codex": "^0.2.3"
+  }
+}
