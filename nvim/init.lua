@@ -1,0 +1,7 @@
+require("ui")
+require("options")
+require("keymaps")
+require("statusline")
+require("autocmds")
+require("plugins")
+require("lsp")
