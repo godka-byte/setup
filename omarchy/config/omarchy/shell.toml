@@ -1,0 +1,10 @@
+[font]
+base-size = 12
+
+[bar]
+size-horizontal = 38
+icon-slot = 38
+icon-canvas = 22
+icon-font = 18
+icon-size = 17
+status-slot = 30
